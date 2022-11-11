@@ -9,7 +9,7 @@
 # Меню окон
 Меню окон позволяет переключаться между окнами. Кнопка "Close" закрывает это окно. Подробнее об окнах:
 * [Ballistics](https://github.com/arrgn/PhysCalc/wiki/Ballistics)
-* _calcs
+* [Calcs](https://github.com/arrgn/PhysCalc/wiki/Calcs)
 * _forces
 
 # Меню авторизации
